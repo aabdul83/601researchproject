@@ -48,7 +48,7 @@ buildings_by_cd <- buildings_by_cd %>%
 
 
 # add census data 
-census_api_key("16a14cc5217aa73c0f9a8d2fff09822427f8ce84")
+census_api_key("YOUR KEY HERE")
 
 # pulling from the 2024 acs 5-year survey data. 2020-2024. B19013_001E is median household income and B25001_001E is the total housing units
 tracts <- get_acs(geography = "tract",
